@@ -1,0 +1,10 @@
+{
+  "design": "Exact leave one participant out; amount model; independent studies",
+  "inputs": {
+    "1": "bac137cebe4d85490fa92fac254c779447be52bcd50c3cdd6f097c7ac17e01b7",
+    "2": "f8fba984569b520e96a9cd82162f13142991379ed7ceffd70758acabc7a4c464"
+  },
+  "r_backend_sha256": "bd16a8f79e585e993c4da976ffb343138ff099348981b7933f07a90ff375fb77",
+  "REML": true,
+  "optimizer": "bobyqa"
+}

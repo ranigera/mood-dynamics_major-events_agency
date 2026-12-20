@@ -1,0 +1,28 @@
+{
+  "python_source_sha256": "e5cd6a2e7b417454a1e4cd31f1411d7347a53e27d8592c61e75956fcce970216",
+  "support_source_sha256": "b61900abb189e5bad224349b760fe6053268ab6fe456184057cfbefe4cea6ce5",
+  "r_source_sha256": "814d0679ea1f4011838c56d8fb5121b9c75156955bba015f4eb3fe8d36135398",
+  "seed": 1,
+  "bootstrap": 10000,
+  "R": "R version 4.3.2 (2023-10-31) 1.1.35.1",
+  "python": "3.11.3 (v3.11.3:f3909b8bc8, Apr  4 2023, 20:12:10) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "numpy": "1.26.0",
+  "pandas": "2.2.3",
+  "scipy": "1.11.2",
+  "matplotlib": "3.8.4",
+  "seaborn": "0.13.2",
+  "samples": [
+    1,
+    2
+  ],
+  "models": [
+    "amount",
+    "binary"
+  ],
+  "expected_n": [
+    103,
+    500
+  ],
+  "data_dir": "parsed_data",
+  "results_from": null
+}

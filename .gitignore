@@ -1,0 +1,6 @@
+# Local macOS, Python and R files
+.DS_Store
+.venv/
+__pycache__/
+.Rhistory
+.RData

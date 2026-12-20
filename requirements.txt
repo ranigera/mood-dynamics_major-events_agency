@@ -1,0 +1,14 @@
+numpy==1.26.0
+pandas==2.2.3
+scipy==1.11.2
+matplotlib==3.8.4
+seaborn==0.13.2
+statsmodels==0.14.0
+patsy==0.5.3
+ipython==8.13.2
+pymer4==0.8.2
+rpy2==3.5.14
+pingouin==0.5.4
+scikit-learn==1.5.2
+Pillow==9.5.0
+Jinja2==3.1.2

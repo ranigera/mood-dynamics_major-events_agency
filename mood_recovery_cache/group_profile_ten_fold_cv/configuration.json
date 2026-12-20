@@ -1,0 +1,10 @@
+{
+  "folds": 10,
+  "repetitions": 10,
+  "seed": 1,
+  "inputs": {
+    "1": "bac137cebe4d85490fa92fac254c779447be52bcd50c3cdd6f097c7ac17e01b7",
+    "2": "f8fba984569b520e96a9cd82162f13142991379ed7ceffd70758acabc7a4c464"
+  },
+  "backend_sha256": "8e046081c9a91ece8169c59a745e3fd56eb6715153516a6a404a7c64dfa8aff9"
+}
